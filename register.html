@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-wrapper">
+            <h1 class="form-title">Создать аккаунт</h1>
+            
+            <form class="auth-form" id="registerForm">
+                <div class="input-group">
+                    <label>Имя</label>
+                    <input type="text" placeholder="Введите ваше имя" required>
+                </div>
+                
+                <div class="input-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="Введите ваш email" required>
+                </div>
+                
+                <div class="input-group">
+                    <label>Пароль</label>
+                    <input type="password" placeholder="Введите пароль" required>
+                </div>
+                
+                <div class="input-group">
+                    <label>Подтвердить пароль</label>
+                    <input type="password" placeholder="Повторите пароль" required>
+                </div>
+
+                <button type="submit" class="btn-primary">Регистрация</button>
+            </form>
+
+            <div class="form-footer">
+                <span>Уже есть аккаунт?</span>
+                <a href="index.html" class="link">Войти</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('registerForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            window.location.href = 'index.html';
+        });
+    </script>
+</body>
+</html>
